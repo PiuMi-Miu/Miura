@@ -1,2 +1,0 @@
-# Miura
-My Github Profile
